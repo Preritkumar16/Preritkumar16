@@ -113,16 +113,6 @@ Health and wellness application featuring workout tracking, diet planning, medit
 
 ---
 
-## GitHub Statistics
-
-![GitHub Stats](YOUR_GITHUB_STATS_LINK)
-
-![GitHub Streak](YOUR_GITHUB_STREAK_LINK)
-
-![Top Languages](YOUR_TOP_LANGUAGES_LINK)
-
----
-
 ## Connect
 
 * LinkedIn: linkedin.com/in/prerit-kumar24
